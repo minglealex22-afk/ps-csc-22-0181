@@ -1,0 +1,117 @@
+<!DOCTYPE html>
+<html>
+  <head>
+    <meta charset="utf-8">
+    <title>Room with Table, Chairs, & Items</title>
+    <script src="https://aframe.io/releases/1.4.2/aframe.min.js"></script>
+  </head>
+  <body>
+    <a-scene background="color: #ECECEC">
+
+      <!-- FLOOR -->
+      <a-plane position="0 0 0" rotation="-90 0 0" width="6" height="6" color="#CCCCCC"></a-plane>
+      <!-- Ceiling -->
+      <a-plane position="0 3 0" rotation="90 0 0" width="6" height="6" color="#DDDDDD"></a-plane>
+
+      <!-- Walls -->
+      <a-plane position="0 1.5 -3" width="6" height="3" color="#AAAAAA"></a-plane>
+      <a-plane position="0 1.5 3" rotation="180 0 0" width="6" height="3" color="#AAAAAA"></a-plane>
+      <a-plane position="-3 1.5 0" rotation="0 90 0" width="6" height="3" color="#BBBBBB"></a-plane>
+      <a-plane position="3 1.5 0" rotation="0 -90 0" width="6" height="3" color="#BBBBBB"></a-plane>
+
+      <!-- Table -->
+      <a-box position="0 1 0" width="2" height="0.15" depth="1" color="#8B4513"></a-box>
+      <a-box position="-0.9 0.5 -0.4" width="0.15" height="1" depth="0.15" color="#654321"></a-box>
+      <a-box position="0.9 0.5 -0.4" width="0.15" height="1" depth="0.15" color="#654321"></a-box>
+      <a-box position="-0.9 0.5 0.4" width="0.15" height="1" depth="0.15" color="#654321"></a-box>
+      <a-box position="0.9 0.5 0.4" width="0.15" height="1" depth="0.15" color="#654321"></a-box>
+
+      <!-- Tablecloth -->
+      <a-plane position="0 1.08 0"  rotation="-90 0 0" width="2.1" height="1.1" color="#F5F5DC" opacity="0.9"></a-plane>
+
+      
+      <!-- Left Chair -->
+      <a-entity id="chair1" position="-1.4 0 0" rotation="0 90 0">
+        <!-- seat -->
+        <a-box width="0.55" height="0.05" depth="0.55" color="#A97442" position="0 0.45 0"></a-box>
+        <!-- backrest -->
+        <a-box width="0.55" height="0.70" depth="0.05" color="#8B5A2B" position="0 0.85 -0.25"></a-box>
+        <!-- backrest slats -->
+        <a-box width="0.10" height="0.60" depth="0.05" color="#75421F" position="-0.20 0.82 -0.26"></a-box>
+        <a-box width="0.10" height="0.60" depth="0.05" color="#75421F" position="0 0.82 -0.26"></a-box>
+        <a-box width="0.10" height="0.60" depth="0.05" color="#75421F" position="0.20 0.82 -0.26"></a-box>
+        <!-- chair legs -->
+        <a-box width="0.07" height="0.45" depth="0.07" color="#5C3317" position="-0.23 0.22 -0.23"></a-box>
+        <a-box width="0.07" height="0.45" depth="0.07" color="#5C3317" position="0.23 0.22 -0.23"></a-box>
+        <a-box width="0.07" height="0.45" depth="0.07" color="#5C3317" position="-0.23 0.22 0.23"></a-box>
+        <a-box width="0.07" height="0.45" depth="0.07" color="#5C3317" position="0.23 0.22 0.23"></a-box>
+      </a-entity>
+
+      <!-- Right Chair -->
+      <a-entity id="chair2" position="1.4 0 0" rotation="0 -90 0">
+        <!-- seat -->
+        <a-box width="0.55" height="0.05" depth="0.55" color="#A97442" position="0 0.45 0"></a-box>
+        <!-- backrest -->
+        <a-box width="0.55" height="0.70" depth="0.05" color="#8B5A2B" position="0 0.85 -0.25"></a-box>
+        <!-- backrest slats -->
+        <a-box width="0.10" height="0.60" depth="0.05" color="#75421F" position="-0.20 0.82 -0.26"></a-box>
+        <a-box width="0.10" height="0.60" depth="0.05" color="#75421F" position="0 0.82 -0.26"></a-box>
+        <a-box width="0.10" height="0.60" depth="0.05" color="#75421F" position="0.20 0.82 -0.26"></a-box>
+        <!-- legs -->
+        <a-box width="0.07" height="0.45" depth="0.07" color="#5C3317" position="-0.23 0.22 -0.23"></a-box>
+        <a-box width="0.07" height="0.45" depth="0.07" color="#5C3317" position="0.23 0.22 -0.23"></a-box>
+        <a-box width="0.07" height="0.45" depth="0.07" color="#5C3317" position="-0.23 0.22 0.23"></a-box>
+        <a-box width="0.07" height="0.45" depth="0.07" color="#5C3317" position="0.23 0.22 0.23"></a-box>
+      </a-entity>
+
+      <!-- ITEMS ON TABLE -->
+      <!-- Placeholder: Milo Tin -->
+      <a-cylinder height="0.25" radius="0.10"
+                  color="#0A5F0A" 
+                  position="0 1.15 0">
+        <a-text value="MILO" align="center" position="0 0.05 0.105" rotation="0 0 0" color="white" width="1"></a-text>
+      </a-cylinder>
+
+      <!-- Placeholder: Milk Tin -->
+      <a-cylinder height="0.25" radius="0.10"
+                  color="#708090"
+                  position="0.3 1.15 0">
+        <a-text value="MILK" align="center" position="0 0.05 0.105" rotation="0 0 0" color="white" width="0.9"></a-text>
+      </a-cylinder>
+
+      <!-- Placeholder: Cup 1 -->
+      <a-cylinder height="0.15" radius="0.07"
+                  color="#FFFFFF"
+                  position="-0.3 1.15 0.1"></a-cylinder>
+
+      <!-- Placeholder: Cup 2 -->
+      <a-cylinder height="0.15" radius="0.07"
+                  color="#FFFFFF"
+                  position="-0.3 1.15 -0.1"></a-cylinder>
+
+      <!-- Wall Decoration (welcome card on the wall) -->
+      <a-plane position="0 2  -2.99" width="1.5" height="1" color="#FFD700">
+        <a-text value="Welcome!" align="center" color="#000" position="0 0 0.01" width="2"></a-text>
+      </a-plane>
+
+      <!-- Camera inside room, better position -->
+      <a-entity camera look-controls position="0 1.6 2.5"></a-entity>
+
+    </a-scene>
+  </body>
+</html>
+
+
+
+
+
+
+
+
+
+
+
+
+
+  
+
